@@ -1,3 +1,3 @@
 ## List of Simple Git commands and what they do...
 
--> `git clone` 
+-> `git clone` : copies the current state of the remote repository (on GitHub) to your local machine (local repository)
