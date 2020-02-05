@@ -1,3 +1,3 @@
 ## List of Simple Git commands and what they do...
 
-1. `git clone` 
+-> `git clone` 
