@@ -15,3 +15,5 @@
 7. `git checkout` : used for moving between branches [e.g. `git checkout -b <branch_name>`] If that branch name doesn't exist then a new branch is created
 
 8. `git stash` : like a stack for storing unstaged changes, allows you to move branches but save your un-committed work. [e.g. `git stash push` - stores changes, `git stash pop` - retrieves changes]
+
+9. `git pull` : updates the local repository to the state of the remote
