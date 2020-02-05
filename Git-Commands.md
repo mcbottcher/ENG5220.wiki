@@ -1,3 +1,3 @@
 ## List of Simple Git commands and what they do...
 
-*`git clone` 
+1. `git clone` 
