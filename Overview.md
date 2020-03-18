@@ -1,7 +1,11 @@
-# Overview
+Overview of hardware - intro
+
 
 ***
 
-Overview of hardware
-Block diagram
+## Block Diagram
+
+
+***
+
 Photo of full system (glove being worn, connected to pi)
