@@ -1,6 +1,5 @@
 * [Home]()
-* [Installation]()
-* [Hardware Design]()
+* [Hardware Design](https://github.com/mcbottcher/ENG5220/wiki/Hardware-Design)
   * [Overview]()
   * [The Glove]()
   * [Main PCB Design]()
