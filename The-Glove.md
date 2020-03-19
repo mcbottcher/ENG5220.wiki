@@ -1,6 +1,7 @@
 ### Sensors
 #### Flex Sensors
 There are five flex sensors on the glove to measure the bending of each finger. When the user bends a finger, the sensor is flexed and its resistance increases. The flex sensors are 2.2" long and vary in resistance from approximately 25k to 100k Ohms.
+
 https://thepihut.com/products/adafruit-short-flex-sensor?variant=27739199569&currency=GBP&gclid=EAIaIQobChMIlNqH9-2m6AIVRIjVCh1JzwrUEAkYAiABEgJhIPD_BwE
 
 #### Accelerometer/Gyroscope
