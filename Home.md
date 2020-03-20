@@ -1,5 +1,5 @@
 <p align="center">
-  <img height="265" width="500" src="https://github.com/mcbottcher/ENG5220/blob/master/images/logo_with_text-1.png">
+  <img height="269" width="500" src="https://github.com/mcbottcher/ENG5220/blob/master/images/logo_with_text-1.png">
 </p>
 
 
