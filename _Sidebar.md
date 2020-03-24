@@ -10,6 +10,7 @@
   * [GUI Design](https://github.com/mcbottcher/ENG5220/wiki/GUI-Design)
   * [Data Acquisition and Storage](https://github.com/mcbottcher/ENG5220/wiki/Data-Acquisition-and-Storage)
   * [Neural Network (Learning and Predicting)](https://github.com/mcbottcher/ENG5220/wiki/Neural-Network-(Learning-and-Predicting))
+  * [Real-Time Requirements](https://github.com/mcbottcher/ENG5220/wiki/Real-Time-Requirements)
 * [Development](https://github.com/mcbottcher/ENG5220/wiki/Development)
   * [Git Commands](https://github.com/mcbottcher/ENG5220/wiki/Git-Commands)
   * [Test Page](https://github.com/mcbottcher/ENG5220/wiki/Test-Page)
