@@ -1,6 +1,4 @@
-Overview of software
-
-This part is split up into the following sections:
+This section provides information about the software for the Lexicon Glove and is split up into the following sections:
 
 * [Program Structure](https://github.com/mcbottcher/ENG5220/wiki/Program-Structure)
 * [Requirements and User Stories](https://github.com/mcbottcher/ENG5220/wiki/Requirements-and-User-Stories)
