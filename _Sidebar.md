@@ -1,4 +1,5 @@
 * [Home](https://github.com/mcbottcher/ENG5220/wiki)
+* [Applications](https://github.com/mcbottcher/ENG5220/wiki/Applications)
 * [Hardware Design](https://github.com/mcbottcher/ENG5220/wiki/Hardware-Design)
   * [Overview](https://github.com/mcbottcher/ENG5220/wiki/Overview)
   * [The Glove](https://github.com/mcbottcher/ENG5220/wiki/The-Glove)
