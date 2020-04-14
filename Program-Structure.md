@@ -1,4 +1,4 @@
-The overall system design for the Lexicon Glove project is split into different software modules. Modular design allows tasks to be easily allocated between collaborators but also means functionality can be individually tested and verified before being integrated into the overall project.
+The overall system design for the Lexicon Glove project is split into different software modules. Modular design allows tasks to be easily allocated between collaborators but also means functionality can be individually tested and verified before being integrated into the overall project. It also means that the project is very easy to adapt and add to for people wishing to take the technology further. For example, currently all outputs are done with a text to speech audio output, but this could be easily switched with any other sort of output the user desires.
 
 The overall system UML can be seen below. A larger version can also be found [here](https://github.com/mcbottcher/ENG5220/blob/master/images/systemUML.png).
 ***
