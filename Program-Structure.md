@@ -13,4 +13,4 @@ For overall sampling management, the SampleTimer class is provided. This provide
 
 Training data capture and neural network training are managed from the Training Window. The neural network is trained in python using Keras with a Tensorflow backend. The script then saves the model in json format. Real-time interpretations are provided in the Interpret Window in Cpp. The model json is loaded and converted into a Cpp model using the Frugally Deep framework.
 
-For more detail of the software modules please refer to the other sections of the wiki's Software section.
+> For more detail of the software modules please refer to the other sections of the wiki's Software section.
