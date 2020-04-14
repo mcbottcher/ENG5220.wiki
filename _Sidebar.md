@@ -12,7 +12,7 @@
   * [GUI Design](https://github.com/mcbottcher/ENG5220/wiki/GUI-Design)
   * [Neural Network](https://github.com/mcbottcher/ENG5220/wiki/Neural-Network)
   * [Real-Time Requirements](https://github.com/mcbottcher/ENG5220/wiki/Real-Time-Requirements)
-  * [Continuous Integration and Unit Testing]
+  * [Continuous Integration and Unit Testing](https://github.com/mcbottcher/ENG5220/wiki/Continous-Integration-and-Unit-Testing)
 * [Development](https://github.com/mcbottcher/ENG5220/wiki/Development)
   * [Git Commands](https://github.com/mcbottcher/ENG5220/wiki/Git-Commands)
   * [Test Page](https://github.com/mcbottcher/ENG5220/wiki/Test-Page)
