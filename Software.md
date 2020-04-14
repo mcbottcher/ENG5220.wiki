@@ -7,4 +7,4 @@ This section provides information about the software design for the Lexicon Glov
 * [Real-Time Requirements](https://github.com/mcbottcher/ENG5220/wiki/Real-Time-Requirements) : describing how the real-time requirements of the project have been managed in the software
 * [Continuous Integration and Unit Tests]() : describing the use of a CI build system and unit testing
 
-Full code documentation can be further found at the project's [Doxygen page](https://mcbottcher.github.io/ENG5220) 
+Full code documentation can be further found at the project's [Doxygen page](https://mcbottcher.github.io/ENG5220). 
