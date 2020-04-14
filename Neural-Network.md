@@ -8,10 +8,9 @@ The neural network is setup to have 220 inputs, and the number of outputs depend
 
 ***
 ### Learning
-Info about the process of teaching the network a new action
-- repeat action x no. times and provide desired output
-- data stored in .csv files and then fed through network
+When acquiring data for a new gesture, this is done in 2 second periods, giving a total of 220 samples. For each cycle, these 220 data points are inserted into a new row of a csv file dedicated to that movements. The number of iterations the user must perform is currently a set value, defined in a pre-processor statement which is easy to change. 
 
+The training of the network is performed in a python script, called from the Qt application. The reason this is performed in python is that it allows the use of the well documented and easy to use neural network design API called Keras. Keras is only available in python currently. Its advantage is that it makes network design very straight forward including many options for different neural network concepts and methods, making it ideal for developing a neural network. The network is currently a very simple sequential network with one fully connected hidden layer. Data from the gesture csv files is read into the script and used to train the network. The trained model is then saved to a json file format using the [Frugally Deep](https://github.com/Dobiasd/frugally-deep) API, meaning it ready in a format to be used in the Cpp application. 
 
 ***
 ### Interpreting
