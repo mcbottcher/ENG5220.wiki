@@ -17,5 +17,5 @@ A GUI written in Qt is used to control the Lexicon Glove. The application, which
 
 * **Data Viewing** - In this window, graphs displaying the incoming data from each of the sensors are shown. This could be used to debug any problems that might occur with the hardware of the glove. Different sensor data plot can be turned on and off at the user's convenience. 
 ***
-![mainwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/datamonitoringwindow.png)
+![mainwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/monitorwindow.png)
 ***
