@@ -10,12 +10,12 @@ A GUI written in Qt is used to control the Lexicon Glove. The application, which
 ![trainingwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/trainingWindow.png)
 ***
 
-* **Interpret Mode** - This window is used when the user wants the glove to interpret their hand movements in real time to provide text and audio outputs.
+* **Interpret Mode** - This window is used when the user wants the glove to interpret their hand movements in real time to provide text and audio outputs. The window further provides bars which indicate the confidence of the outputs of the neural network associated with each gesture. This is also very convenient for debugging and having a more visual indication of how the neural network is behaving. 
 ***
 ![mainwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/interpretwindow.png)
 ***
 
-* **Data Viewing** - In this window, graphs displaying the incoming data from each of the sensors are shown. This could be used to debug any problems that might occur with the hardware of the glove.
+* **Data Viewing** - In this window, graphs displaying the incoming data from each of the sensors are shown. This could be used to debug any problems that might occur with the hardware of the glove. Different sensor data plot can be turned on and off at the user's convenience. 
 ***
 ![mainwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/datamonitoringwindow.png)
 ***
