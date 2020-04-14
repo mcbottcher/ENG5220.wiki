@@ -1,3 +1,8 @@
+A neural network is used to interpret the data-stream from the sensors and predict which gesture is being performed in real-time. The use of a neural network in the Lexicon Glove framework brings multiple advantages:
+
+*
+
+
 Brief description about why a neural network is used and structure
 - to be able to teach the system new actions and link to words
 - makes the design much less 'limited' and allows users to create custom gestures to suit their own needs
