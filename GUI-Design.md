@@ -5,7 +5,7 @@ A GUI written in Qt is used to control the Lexicon Glove. The application, which
 ![mainwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/mainwindow.png)
 ***
 
-* **Training Mode** - This window takes the user through the process of creating a new gesture by repeating it a number of times and providing a word or phrase to link to it.
+* **Training Mode** - This window handles everything associated with training the neural network. If the user wants to add a new gesture to the database, they must insert the word associated with the gesture into the text edit box and press the "Train word" button. The user is then instructed through the new gesture data acquisition in the "Data Acquisition" section, with status LEDs to display the progress to the user. When a new gesture is successfully captured, the data will be stored in a csv file with the same name as the word associated with that motion.    
 ***
 ![trainingwindow](https://github.com/mcbottcher/ENG5220/blob/master/images/trainingWindow.png)
 ***
