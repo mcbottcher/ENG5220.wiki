@@ -11,3 +11,4 @@ The Lexicon Glove sensors use I2C to communicate with the raspberry pi. For this
 
 For overall sampling management, the SampleTimer class is provided. This provides an interface between the main application and communication with the sensor hardware. The SampleTimer class also makes use of a cpp Timer module to set its sample rate and a filter module to provide customisable filtering to the sampled data. 
 
+Training data capture and neural network training are managed from the Training Window. The neural network is trained in python using Keras with a Tensorflow backend. The script then saves the model in json format. Real-time interpretations are provided in the Interpret Window in Cpp. The model json is loaded and converted into a Cpp model using the Frugally Deep framework.
