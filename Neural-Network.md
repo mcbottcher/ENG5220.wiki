@@ -20,4 +20,10 @@ When the Interpret Window is launched, the application will search for and load 
 
 The model then performs one feed forward pass of the network and the predicted output weights stored as a vector. The output weights act in a such a way that they produce the probability of that output corresponding to the given network inputs. This is done on a scale from 0 - 1.0, where all the outputs will sum to 1.0.
 
-Based on these values, the highest predicted output can be determined and, if it larger than a threshold value, used to produce an output with the text-to-speech functionality. A threshold value is required since the network is always interpreting so if gestures aren't being performed this acts as a way blocking the output until a recognised gesture is performed.  
+Based on these values, the highest predicted output can be determined and, if it larger than a threshold value, used to produce an output with the text-to-speech functionality. A threshold value is required since the network is always interpreting so if gestures aren't being performed this acts as a way blocking the output until a recognised gesture is performed.
+
+***
+# Useful Sources
+These are source found to explain the concepts of neural networks very well from a beginner point of view:
+https://victorzhou.com/blog/intro-to-cnns-part-1/
+https://victorzhou.com/blog/keras-cnn-tutorial/  
