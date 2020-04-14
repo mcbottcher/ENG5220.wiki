@@ -7,6 +7,8 @@ A neural network is used to interpret the data-stream from the sensors and predi
 The neural network is setup to have 220 inputs, and the number of outputs dependent on the user's selection of gestures. There are 11 sensors on the Lexicon Glove, and given the sampling rate of 10Hz and a 2 second gesture capture period, this gives the total of 220 inputs. Every time the 11 new samples are taken, they are inserted into the network and the existing inputs shifted by one step. In this way the network can capture gestures which involve movement and not just static hand gestures, since it can "see" the last 2 seconds of movement. 
 
 ***
+![neuralnetworkoverview](https://github.com/mcbottcher/ENG5220/blob/master/images/neuralnet.png)
+***
 ### Learning
 When acquiring data for a new gesture, this is done in 2 second periods, giving a total of 220 samples. For each cycle, these 220 data points are inserted into a new row of a csv file dedicated to that movements. The number of iterations the user must perform is currently a set value, defined in a pre-processor statement which is easy to change. 
 
