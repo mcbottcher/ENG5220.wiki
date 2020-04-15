@@ -7,6 +7,8 @@ The project uses the Travis CI build system in order to perform continuous check
 - It is useful to check that the project will build on a machine that is not your own. Different machines can be very different, so something that works on your machine may not work on the one you actually want to deploy it on e.g. Raspberry Pi. This is why is a good idea to emulate the deployment machine in the build system to make sure your code is compatible with the target device.
 
 The current build status can be viewed by clicking the icon
+[![Build Status](https://travis-ci.com/mcbottcher/ENG5220.svg?branch=master)](https://travis-ci.com/mcbottcher/ENG5220)
+
 
 
 *** 
