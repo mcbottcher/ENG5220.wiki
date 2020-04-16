@@ -1,5 +1,6 @@
 * [Home](https://github.com/mcbottcher/ENG5220/wiki)
 * [Applications](https://github.com/mcbottcher/ENG5220/wiki/Applications)
+* [Demonstration Videos](https://github.com/mcbottcher/ENG5220/wiki/Demonstration-Videos)
 * [Requirements and User Stories](https://github.com/mcbottcher/ENG5220/wiki/Requirements-and-User-Stories)
 * [Hardware Design](https://github.com/mcbottcher/ENG5220/wiki/Hardware-Design)
   * [Overview](https://github.com/mcbottcher/ENG5220/wiki/Overview)
