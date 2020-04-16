@@ -15,7 +15,7 @@ The current build status can be viewed by clicking the icon
 *** 
 # Modular Organisation
 
-The project has a highly modular design, and this allows code modules to be easily developed and tested in isolation before being added to the overall project. A number of these modules are also included as sub-repositories, with the idea being that that a sub-module does a single job and could be included in other projects too. If a bug is found and a change made, the sub-module will update across all projects it is included in. 
+The project has a highly modular design, and this allows code modules to be easily developed and tested in isolation before being added to the overall project. A number of these modules are also included as sub-repositories, with the idea being that that a sub-module does a single job and could be included in other projects too. If a bug is found and a change made, the sub-module will update across all projects it is included in, meaning it doesn't have to be updated manually by everyone that uses that module.
 
 ***
 # Unit Testing
