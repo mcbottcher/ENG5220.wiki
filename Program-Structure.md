@@ -1,8 +1,8 @@
 The overall system design for the Lexicon Glove project is split into different software modules. Modular design allows tasks to be easily allocated between collaborators but also means functionality can be individually tested and verified before being integrated into the overall project. It also means that the project is very easy to adapt and add to for people wishing to take the technology further. For example, currently all outputs are done with a text to speech audio output, but this could be easily switched with any other sort of output the user desires.
 
-The overall system UML can be seen below. A larger version can also be found [here](https://github.com/mcbottcher/ENG5220/blob/master/images/systemUML.png).
+The overall system UML can be seen below. A larger version can also be found [here](https://github.com/mcbottcher/ENG5220/blob/master/images/FullUML.png).
 ***
-![system_UML](https://github.com/mcbottcher/ENG5220/blob/master/images/systemUML.png)
+![system_UML](https://github.com/mcbottcher/ENG5220/blob/master/images/FullUML.png)
 ***
 
 The software for the Lexicon Glove is based around the QT framework due to its GUI capabilities, improving the user experience. The GUI provides three different window options: the Monitoring Window, the Interpret Window and the Training Window. These windows are launched from the main application window. Window specific functionality is implemented in each window's class. Functionality shared by all windows such as the sampling of sensor data is managed from the Main Window class.
