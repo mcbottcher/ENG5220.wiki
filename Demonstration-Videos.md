@@ -1,0 +1,8 @@
+Follow the links to see videos demonstrating the key functions of the Lexicon Glove:
+
+Learning to Say Hello - https://www.youtube.com/watch?v=EI1lvejPAGQ
+
+Learning the Alphabet - https://www.youtube.com/watch?v=ruQjolginZA
+
+Data Acquisition - 
+
