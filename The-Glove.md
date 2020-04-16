@@ -13,7 +13,7 @@ An MPU-6050 accelerometer/gyroscope is placed on the main PCB which is mounted o
 </p>
 
 <p align="center">
-  <img height="262" width="456" src="https://github.com/mcbottcher/ENG5220/blob/master/images/glove_photo_1.png">
+  <img height="340" width="605" src="https://github.com/mcbottcher/ENG5220/blob/master/images/glove_photo_1.jpg">
 </p>
 
 
