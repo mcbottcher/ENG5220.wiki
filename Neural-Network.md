@@ -24,6 +24,6 @@ Based on these values, the highest predicted output can be determined and, if it
 
 ***
 # Useful Sources
-These are source found to explain the concepts of neural networks very well from a beginner point of view:
+These are sources found to explain the concepts of neural networks very well from a beginner point of view:
 - https://victorzhou.com/blog/intro-to-cnns-part-1/
 - https://victorzhou.com/blog/keras-cnn-tutorial/  
