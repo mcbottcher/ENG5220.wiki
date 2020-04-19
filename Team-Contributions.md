@@ -1,3 +1,3 @@
 <p align="center">
-  <img height="540" width="1000" src="https://github.com/mcbottcher/ENG5220/blob/master/images/contributions.png">
+  <img height="446" width="794" src="https://github.com/mcbottcher/ENG5220/blob/master/images/contributions.png">
 </p>
