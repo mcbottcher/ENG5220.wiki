@@ -1,9 +1,10 @@
 ### Schematic
 
-Picture of schematic and brief description of circuit
+</p><img height="590" width="800" src="https://github.com/mcbottcher/ENG5220/blob/master/images/SCHEMATIC-1.png">
 
+The schematic is grouped into the main sections. The 5 flex sensors form voltage dividers with resistors R1-5 and these voltages are buffered by U1 and U2 and then input to ADCs J1 and J3. A quad channel op-amp and ADC are used for the first four fingers and then a single channel op-amp and ADC for the fifth.
 
-</p><img height="643" width="863" src="https://github.com/mcbottcher/ENG5220/blob/master/images/SCHEMATIC-1.png">
+The I2C lines (SDA and SCL) are connected to all the ADCs, the accelerometer/gyro and level shifting circuitry which converts from 3V3 to 5V for transmission to the Pi. Voltage regulation is provided J15 to step down the 5V suplly from the Pi to 3V3 for the rest of the circuitry.
 
 ***
 
