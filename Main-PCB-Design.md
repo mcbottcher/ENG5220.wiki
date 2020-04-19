@@ -2,6 +2,9 @@
 
 Picture of schematic and brief description of circuit
 
+
+</p><img height="643" width="863" src="https://github.com/mcbottcher/ENG5220/blob/master/images/SCHEMATIC-1.png">
+
 ***
 
 ### PCB Layout
