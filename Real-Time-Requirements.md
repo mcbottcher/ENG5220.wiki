@@ -2,7 +2,7 @@ The system sampling rate is 10Hz, as based on similar movement based projects wh
 
 This means the overall maximum system latency from sampling to outputting a prediction from the neural network is 100ms.
 
-## Real-time Software Considerations
+## Real-Time Software Considerations
 
 * Timer: To achieve the 10Hz sampling rate, the CppTimer wrapper around the Linux Timers was used. Although not giving the best timing accuracy, it was felt for a maximum latency of 100ms it was acceptable to use this as a system clock.
 
