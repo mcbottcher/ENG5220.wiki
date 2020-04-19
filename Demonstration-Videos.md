@@ -4,5 +4,5 @@ Follow the links to see videos demonstrating the key functions of the Lexicon Gl
 
 ##### Learning the Alphabet - https://www.youtube.com/watch?v=ruQjolginZA
 
-##### Data Acquisition - https://www.youtube.com/watch?v=QNrkXdDmZ1M
+##### Data Acquisition and Monitoring - https://www.youtube.com/watch?v=QNrkXdDmZ1M
 
